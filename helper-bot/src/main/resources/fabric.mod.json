@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "helperbot",
+  "version": "${version}",
+  "name": "Helper Bot",
+  "description": "Бот-помощник: следует, защищает, рубит, копает, фармит и рыбачит.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.helperbot.BotMod"
+    ],
+    "client": [
+      "com.example.helperbot.BotClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
